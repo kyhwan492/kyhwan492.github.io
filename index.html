@@ -1,223 +1,333 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yonghwan Kim | Backend Engineer and AI Agent Engineer</title>
+    <title>Yonghwan Kim — Backend & AI Agent Engineer</title>
     <meta
       name="description"
-      content="Personal website for Yonghwan Kim, a backend engineer and AI agent engineer focused on reliable systems, practical automation, and security-aware engineering."
+      content="Yonghwan Kim — backend and AI agent engineer. Built ixi-O's backend from 0 to 1.3M+ users at LG U+."
     />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Yonghwan Kim — Backend & AI Agent Engineer" />
+    <meta
+      property="og:description"
+      content="Built ixi-O's backend from 0 to 1.3M+ users. Backend, AI agents, security."
+    />
+    <meta property="og:url" content="https://kyhwan492.github.io/" />
+    <meta name="twitter:card" content="summary" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fbfbfa'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23b7791f'/%3E%3C/svg%3E"
+    />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css"
     />
     <link rel="stylesheet" href="./styles.css" />
     <script src="./script.js" defer></script>
   </head>
   <body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
     <div class="site-shell">
       <header class="site-header">
-        <a class="brand" href="#top" aria-label="Go to top">
+        <a class="brand" href="#top" aria-label="Yonghwan Kim — top">
           <span class="brand-mark"></span>
           <span class="brand-text">Yonghwan Kim</span>
         </a>
 
         <nav class="site-nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#work">Work</a>
-          <a href="#interests">Interests</a>
-          <a href="#contact">Contact</a>
+          <a href="#system" data-i18n="nav_system">System</a>
+          <a href="#work" data-i18n="nav_work">Work</a>
+          <a href="#stack" data-i18n="nav_stack">Stack</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
         </nav>
+
+        <div class="controls">
+          <button type="button" class="control lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="flag" data-i18n="lang_flag" aria-hidden="true">🇰🇷</span>
+            <span data-i18n="lang_switch">한국어</span>
+          </button>
+          <button type="button" class="control theme-toggle" id="themeToggle" aria-label="Switch theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6" />
+              <g stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                <line x1="12" y1="2.5" x2="12" y2="5" /><line x1="12" y1="19" x2="12" y2="21.5" />
+                <line x1="2.5" y1="12" x2="5" y2="12" /><line x1="19" y1="12" x2="21.5" y2="12" />
+                <line x1="5.2" y1="5.2" x2="6.9" y2="6.9" /><line x1="17.1" y1="17.1" x2="18.8" y2="18.8" />
+                <line x1="5.2" y1="18.8" x2="6.9" y2="17.1" /><line x1="17.1" y1="6.9" x2="18.8" y2="5.2" />
+              </g>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
       </header>
 
       <main id="top">
         <section class="hero section">
           <div class="hero-copy reveal">
-            <p class="eyebrow">Backend systems, AI agents, security-aware engineering</p>
-            <h1>
-              Building reliable software where infrastructure discipline meets
-              practical automation.
-            </h1>
-            <p class="hero-text">
-              I am Yonghwan Kim, a backend engineer and AI agent engineer with
-              2 years of experience building backend systems and AI agents at LG
-              Uplus.
+            <p class="eyebrow" data-i18n="hero_eyebrow">Backend &amp; AI agent engineer · Seoul</p>
+            <h1 data-i18n="hero_title">Backends that stay boring at a million users.</h1>
+            <p class="hero-sub" data-i18n="hero_sub">
+              I built ixi-O — LG U+'s first AI call app — from the first commit to
+              1.3M+ users.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#work">View selected work</a>
-              <a class="button button-secondary" href="https://github.com/kyhwan492">GitHub</a>
+              <a class="button button-primary" href="#work" data-i18n="hero_cta1">See the work</a>
+              <a class="button button-secondary" href="https://github.com/kyhwan492" data-i18n="hero_cta2">GitHub</a>
             </div>
           </div>
 
-          <aside class="hero-panel reveal">
-            <div class="signal-card">
-              <p class="panel-label">Current focus</p>
-              <ul class="signal-list">
-                <li>Backend services that stay simple under growth</li>
-                <li>AI agent systems that solve real workflow problems</li>
-                <li>Security decisions that improve reliability and trust</li>
-              </ul>
-            </div>
-
-            <div class="stack-card">
-              <p class="panel-label">Core stack</p>
-              <div class="chip-grid">
-                <span>Python</span>
-                <span>TypeScript</span>
-                <span>Java</span>
-                <span>Spring</span>
-                <span>PostgreSQL</span>
-                <span>Redis</span>
-                <span>Kafka</span>
-                <span>Docker</span>
-                <span>OpenAI</span>
-                <span>LangChain</span>
-                <span>PASETO</span>
-                <span>PQC-KEM</span>
-              </div>
-            </div>
-          </aside>
+          <ul class="statband reveal" aria-label="Key numbers">
+            <li class="stat">
+              <span class="stat-num">1.3M+</span>
+              <span class="stat-label" data-i18n="stat_users">users</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num">300M+</span>
+              <span class="stat-label" data-i18n="stat_calls">calls processed</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num">&lt;200<span class="stat-unit">ms</span></span>
+              <span class="stat-label" data-i18n="stat_p99">API P99</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num">150K+</span>
+              <span class="stat-label" data-i18n="stat_ai">AI tasks / day</span>
+            </li>
+          </ul>
         </section>
 
-        <section id="about" class="section reveal">
+        <section id="system" class="section reveal">
           <div class="section-heading">
-            <p class="eyebrow">About</p>
-            <h2>Calm systems thinking, applied to modern software problems.</h2>
+            <p class="eyebrow"><span class="sec-mark">§</span> <span data-i18n="system_eyebrow">System</span></p>
+            <h2 data-i18n="system_title">How ixi-O fits together.</h2>
           </div>
 
-          <div class="content-grid">
-            <div class="card prose-card">
-              <p>
-                My work sits at the intersection of backend engineering, AI
-                agent automation, and security-conscious system design. I care
-                about architectures that remain understandable as they grow, and
-                I prefer practical solutions over novelty for its own sake.
-              </p>
-              <p>
-                That usually means keeping interfaces clean, reducing operational
-                complexity, and using security mechanisms where they create real
-                reliability and trust rather than surface-level sophistication.
-              </p>
-            </div>
+          <figure class="diagram-wrap card">
+            <svg class="diagram" viewBox="0 0 800 404" role="img" aria-labelledby="diagramTitle">
+              <title id="diagramTitle">ixi-O backend architecture</title>
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0,0 L10,5 L0,10 z" class="d-arrow" />
+                </marker>
+              </defs>
 
-            <div class="card detail-card">
-              <p class="detail-label">Areas</p>
-              <ul class="detail-list">
-                <li>Backend APIs, services, and data flows</li>
-                <li>AI agents and workflow automation</li>
-                <li>Authentication, cryptography, and protocol design</li>
-                <li>Developer tooling and infrastructure ergonomics</li>
-              </ul>
-            </div>
-          </div>
+              <!-- edges -->
+              <g class="d-edges">
+                <line x1="400" y1="62" x2="400" y2="90" marker-end="url(#arrow)" />
+                <!-- gateway manifold to 3 services -->
+                <path d="M400,136 L400,154 M190,154 L610,154 M190,154 L190,166 M400,154 L400,166 M610,154 L610,166" />
+                <line x1="190" y1="154" x2="190" y2="166" marker-end="url(#arrow)" />
+                <line x1="400" y1="154" x2="400" y2="166" marker-end="url(#arrow)" />
+                <line x1="610" y1="154" x2="610" y2="166" marker-end="url(#arrow)" />
+                <line x1="190" y1="212" x2="190" y2="248" marker-end="url(#arrow)" />
+                <line x1="400" y1="212" x2="400" y2="248" marker-end="url(#arrow)" />
+                <line x1="610" y1="212" x2="610" y2="248" marker-end="url(#arrow)" />
+                <line x1="400" y1="294" x2="400" y2="324" marker-end="url(#arrow)" />
+                <line x1="610" y1="294" x2="610" y2="324" marker-end="url(#arrow)" />
+              </g>
+
+              <!-- nodes -->
+              <g class="d-nodes">
+                <g class="d-node d-client">
+                  <rect x="325" y="18" width="150" height="44" rx="10" />
+                  <text x="400" y="45">Mobile app</text>
+                </g>
+                <g class="d-node d-accent">
+                  <rect x="310" y="90" width="180" height="46" rx="10" />
+                  <text x="400" y="111" class="d-strong">API Gateway</text>
+                  <text x="400" y="127" class="d-sub">OAuth2 · JWT · PKCE</text>
+                </g>
+                <g class="d-node">
+                  <rect x="115" y="168" width="150" height="44" rx="10" />
+                  <text x="190" y="195">call-service</text>
+                </g>
+                <g class="d-node">
+                  <rect x="325" y="168" width="150" height="44" rx="10" />
+                  <text x="400" y="195">ai-extension</text>
+                </g>
+                <g class="d-node">
+                  <rect x="535" y="168" width="150" height="44" rx="10" />
+                  <text x="610" y="195">member</text>
+                </g>
+                <g class="d-node d-store">
+                  <rect x="115" y="250" width="150" height="44" rx="10" />
+                  <text x="190" y="277">MySQL</text>
+                </g>
+                <g class="d-node d-store">
+                  <rect x="325" y="250" width="150" height="44" rx="10" />
+                  <text x="400" y="277">Redis queue</text>
+                </g>
+                <g class="d-node d-store">
+                  <rect x="535" y="250" width="150" height="44" rx="10" />
+                  <text x="610" y="277">Kafka</text>
+                </g>
+                <g class="d-node d-teal">
+                  <rect x="325" y="324" width="150" height="44" rx="10" />
+                  <text x="400" y="351">LLM server</text>
+                </g>
+                <g class="d-node d-store">
+                  <rect x="535" y="324" width="150" height="44" rx="10" />
+                  <text x="610" y="351">S3 · Data Lake</text>
+                </g>
+              </g>
+            </svg>
+            <figcaption data-i18n="system_cap">
+              Node.js → Kotlin/Spring hexagonal MSA on AWS EKS. LLM calls run async
+              through a Redis queue, so the app stays up even when models don't.
+            </figcaption>
+          </figure>
         </section>
 
         <section id="work" class="section reveal">
           <div class="section-heading">
-            <p class="eyebrow">Selected Work</p>
-            <h2>Structured for real case studies, with placeholders for now.</h2>
+            <p class="eyebrow"><span class="sec-mark">§</span> <span data-i18n="work_eyebrow">Work</span></p>
+            <h2 data-i18n="work_title">A few things I've built.</h2>
           </div>
 
           <div class="work-grid">
             <article class="card project-card">
-              <p class="project-index">01</p>
-              <h3>Backend Systems Case Study</h3>
-              <p>
-                Replace this with one production system or internal platform you
-                built. Focus on scale pressure, system boundaries, and the
-                tradeoffs behind the final design.
+              <p class="project-tag">backend</p>
+              <h3 data-i18n="proj1_title">ixi-O — AI call app, 0→1</h3>
+              <p data-i18n="proj1_line">
+                Designed the backend with no reference; grew it to 1.3M+ users and
+                led the Node.js → Kotlin/Spring migration.
               </p>
-              <p class="project-meta">Placeholder for architecture, constraints, outcome</p>
+              <div class="chip-row">
+                <span>Node.js</span><span>Kotlin</span><span>Spring</span><span>AWS EKS</span>
+              </div>
+              <p class="project-metric"><strong>1.3M+</strong> <span data-i18n="proj1_metric">users</span></p>
             </article>
 
             <article class="card project-card">
-              <p class="project-index">02</p>
-              <h3>AI Agent Workflow Case Study</h3>
-              <p>
-                Add a concrete agent or automation workflow here. Explain what
-                problem it solved, how the agent loop was shaped, and where
-                reliability or human oversight mattered.
+              <p class="project-tag">ai agents</p>
+              <h3 data-i18n="proj2_title">Internal AI agent platform</h3>
+              <p data-i18n="proj2_line">
+                Composite agents callable from any repo, a self-built MCP server, and
+                cmux for multi-agent dev→review→fix loops.
               </p>
-              <p class="project-meta">Placeholder for workflow, tooling, evaluation</p>
+              <div class="chip-row">
+                <span>MCP</span><span>Pydantic AI</span><span>GitHub Actions</span><span>cmux</span>
+              </div>
+              <p class="project-metric"><strong>team-wide</strong> <span data-i18n="proj2_metric">SDLC automation</span></p>
             </article>
 
             <article class="card project-card">
-              <p class="project-index">03</p>
-              <h3>Security or Cryptography Note</h3>
-              <p>
-                Use this slot for protocol design, authentication architecture,
-                or a security-focused implementation detail that reflects your
-                technical judgment.
+              <p class="project-tag">security</p>
+              <h3 data-i18n="proj3_title">Auth &amp; post-quantum security</h3>
+              <p data-i18n="proj3_line">
+                OAuth2/OIDC/JWT with PKCE and carrier SSO, AES-256-GCM, and a
+                PQC-KEM + blockchain scheme.
               </p>
-              <p class="project-meta">Placeholder for threat model, design choice, reasoning</p>
+              <div class="chip-row">
+                <span>OAuth2</span><span>OIDC</span><span>AES-256-GCM</span><span>PQC-KEM</span>
+              </div>
+              <p class="project-metric"><strong data-i18n="proj3_metric_v">patent</strong> <span data-i18n="proj3_metric">filed</span></p>
             </article>
           </div>
         </section>
 
-        <section id="interests" class="section reveal">
+        <section id="stack" class="section reveal">
           <div class="section-heading">
-            <p class="eyebrow">Technical Interests</p>
-            <h2>Systems that are operationally sane, inspectable, and secure.</h2>
+            <p class="eyebrow"><span class="sec-mark">§</span> <span data-i18n="stack_eyebrow">Stack</span></p>
+            <h2 data-i18n="stack_title">What I build with.</h2>
           </div>
 
-          <div class="interest-grid">
-            <article class="card interest-card">
-              <h3>Backend and Infrastructure</h3>
-              <p>
-                Service boundaries, data consistency, async workflows, message
-                pipelines, and deployment surfaces that remain tractable under
-                change.
-              </p>
-            </article>
+          <div class="logo-wall card">
+            <span class="tech"><img src="https://cdn.simpleicons.org/kotlin" alt="" width="22" height="22" loading="lazy" /><span>Kotlin</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/openjdk" alt="" width="22" height="22" loading="lazy" /><span>Java</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/python" alt="" width="22" height="22" loading="lazy" /><span>Python</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/typescript" alt="" width="22" height="22" loading="lazy" /><span>TypeScript</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" width="22" height="22" loading="lazy" /><span>Node.js</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/spring" alt="" width="22" height="22" loading="lazy" /><span>Spring</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/fastapi" alt="" width="22" height="22" loading="lazy" /><span>FastAPI</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/express" alt="" width="22" height="22" loading="lazy" /><span>Express</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/mysql" alt="" width="22" height="22" loading="lazy" /><span>MySQL</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/redis" alt="" width="22" height="22" loading="lazy" /><span>Redis</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/apachekafka" alt="" width="22" height="22" loading="lazy" /><span>Kafka</span></span>
+            <span class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dynamodb/dynamodb-original.svg" alt="" width="22" height="22" loading="lazy" /><span>DynamoDB</span></span>
+            <span class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="" width="22" height="22" loading="lazy" /><span>AWS</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/docker" alt="" width="22" height="22" loading="lazy" /><span>Docker</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/kubernetes" alt="" width="22" height="22" loading="lazy" /><span>Kubernetes</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/terraform" alt="" width="22" height="22" loading="lazy" /><span>Terraform</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/githubactions" alt="" width="22" height="22" loading="lazy" /><span>GitHub Actions</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/langchain" alt="" width="22" height="22" loading="lazy" /><span>LangChain</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/pydantic" alt="" width="22" height="22" loading="lazy" /><span>Pydantic AI</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/databricks" alt="" width="22" height="22" loading="lazy" /><span>Databricks</span></span>
+          </div>
 
-            <article class="card interest-card">
-              <h3>AI Agents and Automation</h3>
-              <p>
-                Agent systems that are useful in real environments, with clear
-                tool boundaries, grounded outputs, and failure modes that can be
-                managed.
-              </p>
-            </article>
+          <p class="matrix-label protocols-label" data-i18n="stack_protocols">Protocols &amp; security</p>
+          <div class="chip-row protocols">
+            <span>MCP</span><span>OAuth2</span><span>OIDC</span><span>JWT</span><span>PKCE</span><span>AES-256-GCM</span><span>PQC-KEM</span><span>cmux</span>
+          </div>
+        </section>
 
-            <article class="card interest-card">
-              <h3>Security and Cryptography</h3>
-              <p>
-                Practical authentication, applied cryptography, and security
-                controls that support reliability instead of existing only as
-                theoretical polish.
-              </p>
-            </article>
+        <section id="impact" class="section reveal">
+          <div class="section-heading">
+            <p class="eyebrow"><span class="sec-mark">§</span> <span data-i18n="impact_eyebrow">Impact</span></p>
+            <h2 data-i18n="impact_title">By the numbers.</h2>
+          </div>
+
+          <div class="impact-grid">
+            <div class="card graph-card">
+              <p class="matrix-label" data-i18n="graph_title">P99 response time</p>
+              <div class="bars">
+                <div class="bar-row">
+                  <span class="bar-name" data-i18n="graph_api">API</span>
+                  <span class="bar-track"><span class="bar-fill teal" style="width: 50%"></span></span>
+                  <span class="bar-val">&lt;200ms</span>
+                </div>
+                <div class="bar-row">
+                  <span class="bar-name" data-i18n="graph_db">DB query</span>
+                  <span class="bar-track"><span class="bar-fill amber" style="width: 75%"></span></span>
+                  <span class="bar-val">&lt;300ms</span>
+                </div>
+              </div>
+              <p class="graph-foot" data-i18n="graph_foot">Per pod: under 100mcores CPU, under 150MiB memory.</p>
+            </div>
+
+            <div class="card table-card">
+              <table class="metrics">
+                <tbody>
+                  <tr><th scope="row" data-i18n="m_users">Users</th><td>1.3M+</td></tr>
+                  <tr><th scope="row" data-i18n="m_req">Requests / day</th><td>1.5M</td></tr>
+                  <tr><th scope="row" data-i18n="m_ai">AI tasks / day</th><td>150K+</td></tr>
+                  <tr><th scope="row" data-i18n="m_calls">Calls processed</th><td>300M+</td></tr>
+                  <tr><th scope="row" data-i18n="m_qa">Manual QA cut</th><td>50%</td></tr>
+                  <tr><th scope="row" data-i18n="m_deploy">Deploy frequency</th><td>2×</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
 
         <section id="contact" class="section reveal">
           <div class="section-heading">
-            <p class="eyebrow">Contact</p>
-            <h2>Open to thoughtful technical conversations and collaboration.</h2>
+            <p class="eyebrow"><span class="sec-mark">§</span> <span data-i18n="contact_eyebrow">Contact</span></p>
+            <h2 data-i18n="contact_title">Say hello.</h2>
           </div>
 
-          <div class="content-grid">
-            <div class="card contact-card">
-              <p>
-                The current version keeps contact simple. GitHub is linked now,
-                and this section is ready for email, LinkedIn, or writing links
-                when you want to add them.
-              </p>
-              <div class="hero-actions">
-                <a class="button button-primary" href="https://github.com/kyhwan492">GitHub Profile</a>
-              </div>
-            </div>
-
-            <div class="card note-card">
-              <p class="detail-label">Next additions</p>
-              <ul class="detail-list">
-                <li>Add real project writeups with screenshots or diagrams</li>
-                <li>Link notes or essays when writing is ready</li>
-                <li>Add a direct contact method</li>
-              </ul>
+          <div class="contact-row card">
+            <p data-i18n="contact_body">Email is fastest. GitHub shows how I work; LinkedIn has the timeline.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="mailto:kyhwan492@gmail.com" data-i18n="contact_email">Email me</a>
+              <a class="button button-secondary" href="https://github.com/kyhwan492" data-i18n="contact_github">GitHub</a>
+              <a class="button button-secondary" href="https://www.linkedin.com/in/kyhwan492" data-i18n="contact_linkedin">LinkedIn</a>
             </div>
           </div>
         </section>
@@ -225,7 +335,7 @@
 
       <footer class="site-footer">
         <p>Yonghwan Kim</p>
-        <p>Backend engineer and AI agent engineer</p>
+        <p data-i18n="footer_role">Backend &amp; AI agent engineer</p>
         <p><span id="year"></span></p>
       </footer>
     </div>

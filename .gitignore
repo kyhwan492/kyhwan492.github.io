@@ -1,0 +1,4 @@
+# gstack / tooling artifacts
+.snapshot-diff.log
+.gstack/
+.DS_Store
