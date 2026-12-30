@@ -6,14 +6,14 @@
     <title>Yonghwan Kim — Backend & AI Agent Engineer</title>
     <meta
       name="description"
-      content="Yonghwan Kim — backend and AI agent engineer. Built ixi-O's backend from 0 to 1.3M+ users at LG U+."
+      content="Yonghwan Kim — backend and AI agent engineer. One of the two backend engineers who built ixi-O, LG U+'s AI call app with 1.5M+ users."
     />
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Yonghwan Kim — Backend & AI Agent Engineer" />
     <meta
       property="og:description"
-      content="Built ixi-O's backend from 0 to 1.3M+ users. Backend, AI agents, security."
+      content="One of the two backend engineers who built ixi-O, an AI call app with 1.5M+ users."
     />
     <meta property="og:url" content="https://kyhwan492.github.io/" />
     <meta name="twitter:card" content="summary" />
@@ -51,6 +51,7 @@
         <nav class="site-nav" aria-label="Primary">
           <a href="#system" data-i18n="nav_system">System</a>
           <a href="#work" data-i18n="nav_work">Work</a>
+          <a href="#open" data-i18n="nav_open">Open source</a>
           <a href="#stack" data-i18n="nav_stack">Stack</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
         </nav>
@@ -82,10 +83,7 @@
           <div class="hero-copy reveal">
             <p class="eyebrow" data-i18n="hero_eyebrow">Backend &amp; AI agent engineer · Seoul</p>
             <h1 data-i18n="hero_title">Backends that stay boring at a million users.</h1>
-            <p class="hero-sub" data-i18n="hero_sub">
-              I built ixi-O — LG U+'s first AI call app — from the first commit to
-              1.3M+ users.
-            </p>
+            <p class="hero-sub" data-i18n="hero_sub">I'm one of the two backend engineers who built ixi-O, LG U+'s first AI call app. It now has 1.5M+ users.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="#work" data-i18n="hero_cta1">See the work</a>
               <a class="button button-secondary" href="https://github.com/kyhwan492" data-i18n="hero_cta2">GitHub</a>
@@ -94,20 +92,20 @@
 
           <ul class="statband reveal" aria-label="Key numbers">
             <li class="stat">
-              <span class="stat-num">1.3M+</span>
-              <span class="stat-label" data-i18n="stat_users">users</span>
+              <span class="stat-num">1.5M+</span>
+              <span class="stat-label" data-i18n="stat_users">ixi-O users</span>
             </li>
             <li class="stat">
-              <span class="stat-num">300M+</span>
-              <span class="stat-label" data-i18n="stat_calls">calls processed</span>
+              <span class="stat-num">~800M</span>
+              <span class="stat-label" data-i18n="stat_req">requests / month, member service</span>
             </li>
             <li class="stat">
-              <span class="stat-num">&lt;200<span class="stat-unit">ms</span></span>
-              <span class="stat-label" data-i18n="stat_p99">API P99</span>
+              <span class="stat-num">8</span>
+              <span class="stat-label" data-i18n="stat_launch">months from start to launch</span>
             </li>
             <li class="stat">
-              <span class="stat-num">150K+</span>
-              <span class="stat-label" data-i18n="stat_ai">AI tasks / day</span>
+              <span class="stat-num">1/15</span>
+              <span class="stat-label" data-i18n="stat_cost">model cost after our A/B evals</span>
             </li>
           </ul>
         </section>
@@ -139,7 +137,6 @@
                 <line x1="400" y1="212" x2="400" y2="248" marker-end="url(#arrow)" />
                 <line x1="610" y1="212" x2="610" y2="248" marker-end="url(#arrow)" />
                 <line x1="400" y1="294" x2="400" y2="324" marker-end="url(#arrow)" />
-                <line x1="610" y1="294" x2="610" y2="324" marker-end="url(#arrow)" />
               </g>
 
               <!-- nodes -->
@@ -167,7 +164,7 @@
                 </g>
                 <g class="d-node d-store">
                   <rect x="115" y="250" width="150" height="44" rx="10" />
-                  <text x="190" y="277">MySQL</text>
+                  <text x="190" y="277">DocumentDB</text>
                 </g>
                 <g class="d-node d-store">
                   <rect x="325" y="250" width="150" height="44" rx="10" />
@@ -180,10 +177,6 @@
                 <g class="d-node d-teal">
                   <rect x="325" y="324" width="150" height="44" rx="10" />
                   <text x="400" y="351">LLM server</text>
-                </g>
-                <g class="d-node d-store">
-                  <rect x="535" y="324" width="150" height="44" rx="10" />
-                  <text x="610" y="351">S3 · Data Lake</text>
                 </g>
               </g>
             </svg>
@@ -204,40 +197,70 @@
             <article class="card project-card">
               <p class="project-tag">backend</p>
               <h3 data-i18n="proj1_title">ixi-O — AI call app, 0→1</h3>
-              <p data-i18n="proj1_line">
-                Designed the backend with no reference; grew it to 1.3M+ users and
-                led the Node.js → Kotlin/Spring migration.
-              </p>
+              <p data-i18n="proj1_line">One of two backend engineers at launch. Later moved the call domain from Node.js to Kotlin/Spring, tests first.</p>
               <div class="chip-row">
                 <span>Node.js</span><span>Kotlin</span><span>Spring</span><span>AWS EKS</span>
               </div>
-              <p class="project-metric"><strong>1.3M+</strong> <span data-i18n="proj1_metric">users</span></p>
+              <p class="project-metric"><strong>1.5M+</strong> <span data-i18n="proj1_metric">users</span></p>
             </article>
 
             <article class="card project-card">
               <p class="project-tag">ai agents</p>
               <h3 data-i18n="proj2_title">Internal AI agent platform</h3>
-              <p data-i18n="proj2_line">
-                Composite agents callable from any repo, a self-built MCP server, and
-                cmux for multi-agent dev→review→fix loops.
-              </p>
+              <p data-i18n="proj2_line">Agents any repo can call from GitHub Actions, and an MCP knowledge server with hybrid search. Models are picked by A/B evals.</p>
               <div class="chip-row">
-                <span>MCP</span><span>Pydantic AI</span><span>GitHub Actions</span><span>cmux</span>
+                <span>MCP</span><span>LangGraph</span><span>Pydantic AI</span><span>pgvector</span>
               </div>
-              <p class="project-metric"><strong>team-wide</strong> <span data-i18n="proj2_metric">SDLC automation</span></p>
+              <p class="project-metric"><strong>1/15</strong> <span data-i18n="proj2_metric">model cost, with higher faithfulness</span></p>
             </article>
 
             <article class="card project-card">
-              <p class="project-tag">security</p>
-              <h3 data-i18n="proj3_title">Auth &amp; post-quantum security</h3>
-              <p data-i18n="proj3_line">
-                OAuth2/OIDC/JWT with PKCE and carrier SSO, AES-256-GCM, and a
-                PQC-KEM + blockchain scheme.
-              </p>
+              <p class="project-tag">auth</p>
+              <h3 data-i18n="proj3_title">Carrier-pluggable auth</h3>
+              <p data-i18n="proj3_line">OAuth2/OIDC with PKCE for ixi-O's overseas version, still pre-launch. Signing keys rotate without downtime.</p>
               <div class="chip-row">
-                <span>OAuth2</span><span>OIDC</span><span>AES-256-GCM</span><span>PQC-KEM</span>
+                <span>OAuth2</span><span>OIDC</span><span>PKCE</span><span>JWKS</span>
               </div>
-              <p class="project-metric"><strong data-i18n="proj3_metric_v">patent</strong> <span data-i18n="proj3_metric">filed</span></p>
+              <p class="project-metric"><strong>1</strong> <span data-i18n="proj3_metric">adapter per carrier</span></p>
+            </article>
+          </div>
+        </section>
+
+        <section id="open" class="section reveal">
+          <div class="section-heading">
+            <p class="eyebrow"><span class="sec-mark">§</span> <span data-i18n="open_eyebrow">Open source</span></p>
+            <h2 data-i18n="open_title">Outside of work.</h2>
+          </div>
+
+          <div class="work-grid">
+            <article class="card project-card">
+              <p class="project-tag">contributor</p>
+              <h3><a href="https://github.com/dev-five-git/braillify/pulls?q=is%3Apr+author%3Akyhwan492">braillify</a></h3>
+              <p data-i18n="open1_line">Korean braille translation library in Rust. I fixed math rules: number spacing and LaTeX command variants.</p>
+              <div class="chip-row">
+                <span>Rust</span><span>LaTeX</span><span>Braille</span>
+              </div>
+              <p class="project-metric"><strong>2</strong> <span data-i18n="open1_metric">PRs merged</span></p>
+            </article>
+
+            <article class="card project-card">
+              <p class="project-tag">author</p>
+              <h3><a href="https://github.com/kyhwan492/pablay">pablay</a></h3>
+              <p data-i18n="open2_line">Async message board for AI agent teams. Local files and SQLite, no server.</p>
+              <div class="chip-row">
+                <span>TypeScript</span><span>Bun</span><span>SQLite</span>
+              </div>
+              <p class="project-metric"><strong>npm</strong> <span>pablay</span></p>
+            </article>
+
+            <article class="card project-card">
+              <p class="project-tag">author</p>
+              <h3><a href="https://github.com/kyhwan492/memorial-ledger">memorial-ledger</a></h3>
+              <p data-i18n="open3_line">Records of independence activists and veterans, with hashes anchored on-chain so anyone can check for tampering.</p>
+              <div class="chip-row">
+                <span>JavaScript</span><span>Solidity</span><span>SQLite</span>
+              </div>
+              <p class="project-metric"><strong>AGPL-3.0</strong> <span data-i18n="open3_metric">learning project, testnet only</span></p>
             </article>
           </div>
         </section>
@@ -258,14 +281,16 @@
             <span class="tech"><img src="https://cdn.simpleicons.org/fastapi" alt="" width="22" height="22" loading="lazy" /><span>FastAPI</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/express" alt="" width="22" height="22" loading="lazy" /><span>Express</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/mysql" alt="" width="22" height="22" loading="lazy" /><span>MySQL</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/postgresql" alt="" width="22" height="22" loading="lazy" /><span>PostgreSQL</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/redis" alt="" width="22" height="22" loading="lazy" /><span>Redis</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/apachekafka" alt="" width="22" height="22" loading="lazy" /><span>Kafka</span></span>
-            <span class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dynamodb/dynamodb-original.svg" alt="" width="22" height="22" loading="lazy" /><span>DynamoDB</span></span>
-            <span class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="" width="22" height="22" loading="lazy" /><span>AWS</span></span>
+            <span class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dynamodb/dynamodb-original.svg" alt="" width="22" height="22" loading="lazy" /><span>DynamoDB</span></span>
+            <span class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="" width="22" height="22" loading="lazy" /><span>AWS</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/docker" alt="" width="22" height="22" loading="lazy" /><span>Docker</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/kubernetes" alt="" width="22" height="22" loading="lazy" /><span>Kubernetes</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/terraform" alt="" width="22" height="22" loading="lazy" /><span>Terraform</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/githubactions" alt="" width="22" height="22" loading="lazy" /><span>GitHub Actions</span></span>
+            <span class="tech"><img src="https://cdn.simpleicons.org/langgraph" alt="" width="22" height="22" loading="lazy" /><span>LangGraph</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/langchain" alt="" width="22" height="22" loading="lazy" /><span>LangChain</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/pydantic" alt="" width="22" height="22" loading="lazy" /><span>Pydantic AI</span></span>
             <span class="tech"><img src="https://cdn.simpleicons.org/databricks" alt="" width="22" height="22" loading="lazy" /><span>Databricks</span></span>
@@ -273,46 +298,7 @@
 
           <p class="matrix-label protocols-label" data-i18n="stack_protocols">Protocols &amp; security</p>
           <div class="chip-row protocols">
-            <span>MCP</span><span>OAuth2</span><span>OIDC</span><span>JWT</span><span>PKCE</span><span>AES-256-GCM</span><span>PQC-KEM</span><span>cmux</span>
-          </div>
-        </section>
-
-        <section id="impact" class="section reveal">
-          <div class="section-heading">
-            <p class="eyebrow"><span class="sec-mark">§</span> <span data-i18n="impact_eyebrow">Impact</span></p>
-            <h2 data-i18n="impact_title">By the numbers.</h2>
-          </div>
-
-          <div class="impact-grid">
-            <div class="card graph-card">
-              <p class="matrix-label" data-i18n="graph_title">P99 response time</p>
-              <div class="bars">
-                <div class="bar-row">
-                  <span class="bar-name" data-i18n="graph_api">API</span>
-                  <span class="bar-track"><span class="bar-fill teal" style="width: 50%"></span></span>
-                  <span class="bar-val">&lt;200ms</span>
-                </div>
-                <div class="bar-row">
-                  <span class="bar-name" data-i18n="graph_db">DB query</span>
-                  <span class="bar-track"><span class="bar-fill amber" style="width: 75%"></span></span>
-                  <span class="bar-val">&lt;300ms</span>
-                </div>
-              </div>
-              <p class="graph-foot" data-i18n="graph_foot">Per pod: under 100mcores CPU, under 150MiB memory.</p>
-            </div>
-
-            <div class="card table-card">
-              <table class="metrics">
-                <tbody>
-                  <tr><th scope="row" data-i18n="m_users">Users</th><td>1.3M+</td></tr>
-                  <tr><th scope="row" data-i18n="m_req">Requests / day</th><td>1.5M</td></tr>
-                  <tr><th scope="row" data-i18n="m_ai">AI tasks / day</th><td>150K+</td></tr>
-                  <tr><th scope="row" data-i18n="m_calls">Calls processed</th><td>300M+</td></tr>
-                  <tr><th scope="row" data-i18n="m_qa">Manual QA cut</th><td>50%</td></tr>
-                  <tr><th scope="row" data-i18n="m_deploy">Deploy frequency</th><td>2×</td></tr>
-                </tbody>
-              </table>
-            </div>
+            <span>MCP</span><span>OAuth2</span><span>OIDC</span><span>JWT</span><span>PKCE</span><span>JWKS</span><span>gRPC</span>
           </div>
         </section>
 

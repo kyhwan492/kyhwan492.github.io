@@ -18,9 +18,9 @@ Deploy by pushing to the default branch (`main`) — GitHub Pages serves the rep
 
 ## Architecture
 
-The site is **visual-first** (diagram, stat band, logo wall, bar graph, metrics table) rather than prose-heavy — that was a deliberate redesign. Keep new content in that mode.
+The site is **visual-first** (diagram, stat band, project cards, logo wall) rather than prose-heavy — that was a deliberate redesign. Keep new content in that mode.
 
-- `index.html` — single page, semantic `<section>` blocks (`#system`, `#work`, `#stack`, `#impact`, `#contact`) with anchor nav. Every translatable string carries `data-i18n="<key>"`; the hardcoded text is the English fallback. Signature visuals: the hero **stat band**, the inline **SVG architecture diagram** in `#system` (themed via CSS classes `d-node`/`d-accent`/`d-teal`/`d-store`/`d-edges`), and the **logo wall** in `#stack`.
+- `index.html` — single page, semantic `<section>` blocks (`#system`, `#work`, `#open`, `#stack`, `#contact`) with anchor nav. Every translatable string carries `data-i18n="<key>"`; the hardcoded text is the English fallback. Signature visuals: the hero **stat band**, the inline **SVG architecture diagram** in `#system` (themed via CSS classes `d-node`/`d-accent`/`d-teal`/`d-store`/`d-edges`), and the **logo wall** in `#stack`.
 - Tech **logos** load from external CDNs: Simple Icons (`https://cdn.simpleicons.org/<slug>`) for most, Devicon (jsdelivr) for AWS + DynamoDB (not on Simple Icons). Each `.tech img` sits on a white tile so brand colors stay legible in both themes. If adding a tech, verify the slug returns 200 first.
 - `styles.css` — CSS custom properties. **Light is the default** (`:root`); `[data-theme="dark"]` overrides the same tokens. Accents: `--signal` (amber) primary, `--teal` secondary. Breakpoints `880px` and `680px`. Respects `prefers-reduced-motion`.
 - `script.js` — vanilla JS. Holds the **`I18N` dictionary** (`en`/`ko`) plus `applyLang`/`applyTheme` (persisted in `localStorage`; theme defaults light, language auto-selects `ko` for Korean browsers), toggle handlers, scroll-progress bar, scroll-reveal (`IntersectionObserver` → `.is-visible`, one-shot), active-section nav highlighting, footer year.
@@ -33,5 +33,5 @@ Translate prose only — headings, captions, labels. **Tech names, chip labels, 
 
 - **i18n is the contract:** every visible string needs a `data-i18n` key present in BOTH `en` and `ko` in `script.js`. Keys must stay in sync across `index.html`, `I18N.en`, and `I18N.ko` — mismatches leave text untranslated. Verify with: `grep -oE 'data-i18n="[^"]+"' index.html | sort -u` against the dictionary keys (all three sets must match exactly).
 - Scroll-reveal is opt-in per element via the `reveal` class. Note: below-the-fold `.reveal` sections render at `opacity:0` until scrolled into view, so full-page screenshots from the top look blank — force `.is-visible` via JS before capturing.
-- Project/contact content is **real** (sourced from the user's `../../Career/PROFILE.md`). Keep claims accurate — e.g. the PQC-KEM patent is *filed*, not issued.
+- Project/contact content is **real** (sourced from the user's `../../Career/PROFILE.md`). Before adding a number or claim, check it is not marked 사용 금지 there.
 - Fonts load via the Google Fonts `<link>`: Bricolage Grotesque (display), IBM Plex Sans (body), IBM Plex Mono (labels/data). No self-hosted assets.
